@@ -16,9 +16,9 @@ Later that day, I get another text which says:
 
 I am too busy to do this so I ignore the message.  At about 11 that night I get an email which says:
 
-> End of day report 29th April 2021. 
-> You received 5 alerts. 
-> You actioned 4 alerts. 
-> You failed to action 1 alert. 
-> Your achievement score for the day is 17 points. 
-> Your failure score for the day is 4 points. 
+> End of day report 29th April 2021.  
+> You received 5 alerts.  
+> You actioned 4 alerts.  
+> You failed to action 1 alert.  
+> Your achievement score for the day is 17 points.  
+> Your failure score for the day is 4 points.  
