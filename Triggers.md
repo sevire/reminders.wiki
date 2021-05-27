@@ -8,4 +8,6 @@ A trigger need not be proscriptive in terms of what events it triggers, as it is
 
 The base data for all triggers are:
 
+- Id (auto-allocated)
+- Name
 - 
